@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lead Architect Priorities for Accessible and Ethical DevOps</title>
+  <style>
+    :root {
+      --bg: #111111;
+      --surface: #1b1b1b;
+      --surface-alt: #242424;
+      --text: #f7f7f7;
+      --muted: #d6d6d6;
+      --accent: #7dd3fc;
+      --border: #4b5563;
+      --focus: #facc15;
+      --max-width: 1000px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    a { color: var(--accent); }
+
+    a:focus, button:focus, summary:focus {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 1rem;
+      top: -3rem;
+      background: var(--focus);
+      color: #000;
+      padding: 0.75rem 1rem;
+      font-weight: bold;
+      z-index: 1000;
+      text-decoration: none;
+      border-radius: 0.5rem;
+    }
+
+    .skip-link:focus { top: 1rem; }
+
+    header, main, footer {
+      width: min(100% - 2rem, var(--max-width));
+      margin: 0 auto;
+    }
+
+    header { padding: 3rem 0 2rem; }
+
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+
+    h1, h2, h3 { line-height: 1.2; margin-top: 0; }
+
+    h1 { font-size: clamp(2rem, 4vw, 3.3rem); margin-bottom: 1rem; }
+
+    .intro { font-size: 1.1rem; color: var(--muted); max-width: 70ch; }
+
+    nav {
+      margin-top: 2rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1rem 1.25rem;
+    }
+
+    nav h2 { font-size: 1.05rem; margin-bottom: 0.75rem; }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    nav a { text-decoration: none; font-weight: 600; }
+
+    main { padding-bottom: 3rem; }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    section:nth-of-type(even) { background: var(--surface-alt); }
+
+    .section-label {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    p { margin-bottom: 1rem; }
+
+    blockquote {
+      margin: 1.25rem 0;
+      padding: 1rem 1.25rem;
+      border-left: 5px solid var(--accent);
+      background: rgba(125, 211, 252, 0.08);
+    }
+
+    .framework {
+      display: grid;
+      gap: 0.9rem;
+      margin-top: 1rem;
+    }
+
+    .framework div {
+      padding: 1rem;
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    footer { padding: 0 0 3rem; color: var(--muted); }
+
+    @media (min-width: 760px) {
+      nav ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .framework { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <p class="eyebrow">Perspective of a Lead Architect on a DevOps Team</p>
+    <h1>What I Would Prioritize in an Accessible and Ethical DevOps Project</h1>
+    <p class="intro">
+      As a lead architect, I would not treat accessibility and ethics as optional layers or final checkpoints. They would drive the entire project from the start. My focus would be on building systems that actually work for people in real contexts, not just in ideal conditions, and staying accountable to that through continuous iteration and improvement.
+    </p>
+
+    <nav aria-labelledby="page-navigation">
+      <h2 id="page-navigation">Page navigation</h2>
+      <ul>
+        <li><a href="#systems-design">Systems Design</a></li>
+        <li><a href="#information-architecture">Information Architecture</a></li>
+        <li><a href="#ux-visual-design">UX and Visual Design</a></li>
+        <li><a href="#accessibility-ethics">Accessibility and Ethics</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section id="systems-design">
+      <p class="section-label">Section 1</p>
+      <h2>Systems Design</h2>
+      <p>
+        I would build accessibility into the system from the start, not as an add on but as a core requirement. At the same time, I would treat the system as something that must evolve. Real users will always reveal friction points that were not obvious in planning, so the design needs to support ongoing, progressive improvements. This means designing systems that are flexible, inclusive, and intersectional from the beginning, recognizing that users are navigating multiple constraints at once, not just a single accessibility need.
+      </p>
+    </section>
+
+    <section id="information-architecture">
+      <p class="section-label">Section 2</p>
+      <h2>Information Architecture</h2>
+      <p>
+        In information architecture, I would prioritize clarity over cleverness. The structure should make sense to users immediately, not after they learn how the system thinks. Navigation should reduce effort, not create it. That requires consistency, but also empathy for how people actually move through content across different devices, environments, and levels of cognitive load. I would ground this in Rik Williams’ framework of ontology, taxonomy, and choreography so the system is not just organized, but usable over time, across contexts, and in ways that match real behavior.
+      </p>
+    </section>
+
+    <section id="ux-visual-design">
+      <p class="section-label">Section 3</p>
+      <h2>UX and Visual Design</h2>
+      <p>
+        In UX and visual design, usability comes first, always. A visually impressive interface that is hard to use is a failure. Design should guide attention, reduce confusion, and make decisions easier. That means clear hierarchy, intuitive navigation, strong contrast, and meaningful alternative text are not optional details, they are core functionality. I would also push beyond compliance driven design and focus on creating experiences that are actually inclusive, especially for people using assistive technologies or navigating with cognitive and sensory differences.
+      </p>
+    </section>
+
+    <section id="accessibility-ethics">
+      <p class="section-label">Section 4</p>
+      <h2>Accessibility and Ethics</h2>
+      <p>
+        Accessibility and ethics would not be separate concerns, they would shape every stage of the project. I would approach user experience through the social model of disability, focusing on how systems create barriers rather than assuming the problem is the user. That requires an intersectional lens that accounts for how disability overlaps with age, income, and access to technology. Stakeholder analysis is critical here, especially for marginalized groups who are often left out of decision making but most affected by it. And this does not stop at launch. Ethics monitoring needs to be part of deployment, actively tracking fairness, harm, and accessibility so the system remains accountable in real use.
+      </p>
+
+      <blockquote>
+        “It may be necessary to think about the elderly person with low vision who also needs simple interfaces due to their age. Or, as another example, it may be necessary to consider the low-income user with hearing loss who faces financial difficulties in purchasing modern devices.”
+      </blockquote>
+
+      <p>
+        This perspective reinforces the need to design for real, intersecting conditions rather than isolated categories.
+      </p>
+
+      <h3>EthSecDevOps Framework</h3>
+      <div class="framework">
+        <div><strong>Ethics (Eth)</strong><br />Embedding ethical principles into design and decision making.</div>
+        <div><strong>Security (Sec)</strong><br />Protecting systems, data, and users.</div>
+        <div><strong>Development (Dev)</strong><br />Building and testing with integrity.</div>
+        <div><strong>Operations (Ops)</strong><br />Maintaining systems responsibly in live environments.</div>
+      </div>
+
+      <p>
+        Together, these form a unified framework that supports responsible innovation, where accessibility is integrated into every layer of development rather than treated as an isolated concern.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      Built as a one page static website using semantic HTML, clear hierarchy, and high contrast styling.
+    </p>
+  </footer>
+</body>
+</html>
